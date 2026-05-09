@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("AicraftApi")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+5ba217019c70089595da2ae8d87891a4b1177bf2")]
 [assembly: System.Reflection.AssemblyProductAttribute("AicraftApi")]
 [assembly: System.Reflection.AssemblyTitleAttribute("AicraftApi")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

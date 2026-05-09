@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <title>Інформація - AeroScan AI</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="style.css"> <link rel="stylesheet" href="info.html.css"> </head>
+<body>
+
+    <header class="main-header">
+        </header>
+
+    <div class="info-content-wrapper">
+        <h1 class="text-center">Технічна документація AeroScan AI</h1>
+        <p class="subtitle text-center">Детальний опис алгоритмів та архітектури системи</p>
+
+        <div class="info-block">
+            <h2 class="info-section-title"><i class="bi bi-stack"></i> Технологічний стек</h2>
+            <div class="tech-list">
+                <div class="tech-item">
+                    <i class="bi bi-cpu"></i>
+                    <strong>YOLOv8</strong>
+                    <p class="small text-muted">Нейромережа для детекції об'єктів</p>
+                </div>
+                <div class="tech-item">
+                    <i class="bi bi-code-slash"></i>
+                    <strong>.NET 10.0</strong>
+                    <p class="small text-muted">Бекенд на мові C#</p>
+                </div>
+                <div class="tech-item">
+                    <i class="bi bi-lightning-charge"></i>
+                    <strong>ONNX Runtime</strong>
+                    <p class="small text-muted">Високошвидкісний запуск моделей</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="info-block">
+            <h2 class="info-section-title"><i class="bi bi-diagram-3"></i> Процес ідентифікації</h2>
+            <div class="workflow-step">
+                <strong>1. Попередня обробка:</strong> Зміна розміру фото до 640x640 та нормалізація пікселів.
+            </div>
+            <div class="workflow-step">
+                <strong>2. Аналіз нейромережею:</strong> Прохід зображення через згорткові шари моделі YOLO.
+            </div>
+            <div class="workflow-step">
+                <strong>3. Пост-обробка:</strong> Фільтрація результатів (NMS) та отримання характеристик з бази даних.
+            </div>
+        </div>
+
+        <div class="text-center" style="margin-top: 50px;">
+            <a href="index.html" class="btn btn-primary">Повернутися до аналізу</a>
+        </div>
+    </div>
+
+    <script src="main.js"></script>
+</body>
+</html>

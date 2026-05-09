@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="uk">
+    <header class="main-header">
+    <div class="header-left">
+        <div class="radar-container">
+            <div class="radar-circle"></div>
+            <div class="radar-sweep"></div>
+        </div>
+        <span class="site-logo">AeroScan <span class="ai-text">AI</span></span>
+    </div>
+
+    <nav class="header-nav">
+        <a href="info.html" class="nav-item">
+            <i class="bi bi-info-circle"></i> Інформація
+        </a>
+        <a href="archive.html" class="nav-item"><i class="bi bi-database"></i> Архів</a>
+        <a href="javascript:void(0)" class="nav-item" onclick="openAuthorModal()">
+    <i class="bi bi-person-badge"></i> Автор
+</a>
+        <div class="system-status">
+            <span class="status-dot"></span>
+            YOLOv8 Online
+        </div>
+    </nav>
+</header>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AeroScan AI - Аналіз ПС</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="app-container">
+        <h1>AeroScan AI</h1>
+        <p class="subtitle">Інтелектуальна система розпізнавання літальних об’єктів</p>
+        
+        <div id="dropZone" class="upload-box" onclick="document.getElementById('fileInput').click()">
+            <div class="upload-icon">
+                <i class="bi bi-cloud-arrow-up"></i>
+            </div>
+            <h3>Виберіть фотографію</h3>
+            <p class="subtitle">або перетягніть файл сюди (JPG, PNG)</p>
+            <input type="file" id="fileInput" hidden accept="image/*">
+            <button class="btn btn-primary">Вибрати файл</button>
+        </div>
+
+        <div id="previewContainer" style="display: none;">
+            <div class="result-layout">
+                <div class="image-wrapper">
+                    <img id="imagePreview" src="" alt="Ваше фото">
+                </div>
+                <div class="controls">
+                    <h3>Файл завантажено</h3>
+                    <p class="subtitle">Об'єкт готовий до ідентифікації нейромережею YOLO.</p>
+                    <button id="analyzeBtn" class="btn btn-analyze">
+                        <i class="bi bi-cpu me-2"></i> АНАЛІЗУВАТИ
+                    </button>
+                    <button onclick="location.reload()" class="btn" style="color: #ef4444; background: transparent; width: 100%; margin-top: 10px;">
+                        Видалити фотку
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="authorModal" class="modal-overlay">
+    <div class="modal-content">
+        <button class="close-modal" onclick="closeAuthorModal()">&times;</button>
+        
+        <div class="author-info">
+            <div class="author-photo">
+                <img src="../images/Author.jpg" alt="Authors photo">
+            </div>
+            <h2>Власюк Дмитро Сергійович</h2>
+            <p class="author-role">Розробник системи AeroScan AI</p>
+            <hr class="modal-divider">
+            <p class="author-desc">
+                Студент групи Б-122-22-1-УС. Даний проєкт розроблений в рамках дипломної роботи на тему: 
+                <strong>"Інтелектуальна система розпізнавання літальних об’єктів із використанням глибинних нейронних мереж"</strong>.
+            </p>
+            <div class="author-socials">
+                <a href="https://github.com/kitoyaka" target="_blank" class="social-link github">
+                <i class="bi bi-github"></i> GitHub
+                </a> 
+                <a href="https://www.linkedin.com/in/%D0%B4%D0%BC%D0%B8%D1%82%D1%80%D0%BE-%D0%B2%D0%BB%D0%B0%D1%81%D1%8E%D0%BA-0b3a613ab/" target="_blank" class="social-link linkedin">
+                <i class="bi bi-linkedin"></i> LinkedIn
+                </a> 
+                <a href="mailto:vlasiukdima007@gmail.com" class="social-link email">
+                <i class="bi bi-envelope-at-fill"></i> Email
+                </a>
+            </div>
+        </div>  
+    </div>
+</div>
+
+    <script src="main.js"></script>
+</body>
+</html>
