@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AeroScan AI - Архів техніки</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="style.css"> 
+</head>
+<body class="archive-page">
+    <header class="main-header">
+        <div class="header-left">
+            <span class="site-logo" onclick="location.href='index.html'" style="cursor:pointer">
+                AeroScan <span class="ai-text">AI</span>
+            </span>
+        </div>
+        <nav class="header-nav">
+            <a href="index.html" class="nav-item"><i class="bi bi-house"></i> Головна</a>
+            <div class="system-status">
+                <span class="status-dot"></span> Database Online
+            </div>
+        </nav>
+    </header>
+
+    <div class="app-container" style="max-width: 1200px;">
+        <h1>Архів об'єктів</h1>
+        <p class="subtitle">Повний перелік техніки в базі даних AeroScan AI</p>
+        
+
+        <div id="archiveGrid" class="archive-grid">
+            <div class="loading-spinner">
+                <i class="bi bi-arrow-repeat spin"></i> Завантаження бази даних...
+            </div>
+        </div>
+    </div>
+
+    <script src="archive.js"></script>
+</body>
+</html>
